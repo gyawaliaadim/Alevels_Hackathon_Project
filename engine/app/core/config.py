@@ -10,4 +10,4 @@ DB_PATH = APP_DIR.parent / "db.db"   # -> engine/db.db
 
 USE_CACHE = False
 LLM_URL = "http://localhost:11434"
-# print(TRAINED_MODEL_DIR/"glacierlake_model.pth.zip")
+print(TRAINED_MODEL_DIR/"glacierlake_model.pth.zip")
