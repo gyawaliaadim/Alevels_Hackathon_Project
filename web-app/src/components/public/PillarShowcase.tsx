@@ -102,11 +102,11 @@ function PreventMockup() {
             className="absolute inset-0 opacity-60 dark:opacity-30"
             style={{
               backgroundImage:
-                "linear-gradient(to right, rgba(15,107,86,0.16) 1px, transparent 1px), linear-gradient(to bottom, rgba(15,107,86,0.16) 1px, transparent 1px)",
+                "linear-gradient(to right, rgba(143,212,61,0.22) 1px, transparent 1px), linear-gradient(to bottom, rgba(143,212,61,0.22) 1px, transparent 1px)",
               backgroundSize: "28px 28px",
             }}
           />
-          <div className="absolute left-[18%] top-[24%] h-14 w-24 rounded-lg border border-[#0F6B56]/40 bg-[#0F6B56]/12 dark:border-[#8FD43D]/40 dark:bg-[#8FD43D]/12" />
+          <div className="absolute left-[18%] top-[24%] h-14 w-24 rounded-lg border border-[#8FD43D]/40 bg-[#8FD43D]/12" />
           <div className="absolute left-[50%] top-[44%] flex -translate-x-1/2 -translate-y-1/2 flex-col items-center">
             <span className="grid size-9 place-items-center rounded-full bg-[#C86D3B] text-white shadow-md dark:bg-[#E59560] dark:text-[#0E1110]">
               <MapPin className="size-4" />
@@ -119,7 +119,7 @@ function PreventMockup() {
             <span className="text-[#4D5651] dark:text-[#9CA8A2]">
               Scout cadence: twice weekly
             </span>
-            <span className="font-semibold text-[#0F6B56] dark:text-[#8FD43D]">
+            <span className="font-semibold text-[#8FD43D]">
               Low humidity alert
             </span>
           </div>
@@ -147,7 +147,7 @@ function PreventMockup() {
       <div className="flex flex-col justify-between rounded-2xl border border-[#E5E2DA] bg-white p-4 dark:border-[#262E2B] dark:bg-[#161B19] md:col-span-5">
         <div>
           <div className="flex items-center gap-2">
-            <span className="grid size-7 place-items-center rounded-lg bg-[#0F6B56] text-white dark:bg-[#8FD43D] dark:text-[#0E1110]">
+            <span className="grid size-7 place-items-center rounded-lg bg-[#8FD43D] text-[#0E1110]">
               <Bot className="size-4" />
             </span>
             <div>
@@ -164,8 +164,8 @@ function PreventMockup() {
               Early spots noticed on lower foliage before rainy season. How do I
               protect nearby plants?
             </div>
-            <div className="rounded-xl bg-[#0F6B56]/10 px-3 py-2 text-[#141816] dark:bg-[#8FD43D]/12 dark:text-[#E7ECEA]">
-              <span className="inline-flex items-center gap-1 font-semibold text-[#0F6B56] dark:text-[#8FD43D]">
+            <div className="rounded-xl bg-[#8FD43D]/12 px-3 py-2 text-[#141816] dark:text-[#E7ECEA]">
+              <span className="inline-flex items-center gap-1 font-semibold text-[#8FD43D]">
                 <Sparkles className="size-3" /> Quick checklist
               </span>
               <p className="mt-1 leading-relaxed text-[#37403B] dark:text-[#C5CFC9]">
@@ -177,7 +177,7 @@ function PreventMockup() {
         </div>
         <div className="mt-3 flex items-center justify-between rounded-xl border border-[#E5E2DA] bg-[#F8F7F4] px-3 py-2 text-[11px] text-[#6B756F] dark:border-[#262E2B] dark:bg-[#0E1110] dark:text-[#7E8A84]">
           <span>Ask about this plot…</span>
-          <Send className="size-3.5 text-[#0F6B56] dark:text-[#8FD43D]" />
+          <Send className="size-3.5 text-[#8FD43D]" />
         </div>
       </div>
     </div>
@@ -192,13 +192,13 @@ function DiagnoseMockup() {
           <span className="font-data text-[10px] uppercase tracking-wider text-[#6B756F] dark:text-[#7E8A84]">
             Scan Result
           </span>
-          <span className="inline-flex items-center gap-1 rounded-full bg-[#0F6B56]/12 px-2.5 py-0.5 text-[10px] font-semibold text-[#0F6B56] dark:bg-[#8FD43D]/15 dark:text-[#8FD43D]">
+          <span className="inline-flex items-center gap-1 rounded-full bg-[#8FD43D]/15 px-2.5 py-0.5 text-[10px] font-semibold text-[#8FD43D]">
             <CheckCircle2 className="size-3" /> Saved to account
           </span>
         </div>
         <div className="mt-3 rounded-xl border border-[#E5E2DA] bg-white p-4 dark:border-[#262E2B] dark:bg-[#161B19]">
           <div className="flex items-center gap-3">
-            <div className="grid size-14 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-[#0F6B56] to-[#1D8C72] text-white dark:from-[#5D991F] dark:to-[#8FD43D] dark:text-[#0E1110]">
+            <div className="grid size-14 shrink-0 place-items-center rounded-xl bg-gradient-to-br from-[#5D991F] to-[#8FD43D] text-[#0E1110]">
               <ScanLine className="size-6" />
             </div>
             <div className="min-w-0 flex-1">
@@ -210,7 +210,7 @@ function DiagnoseMockup() {
               </p>
               <div className="mt-1.5 flex items-center gap-2">
                 <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-[#E5E2DA] dark:bg-[#262E2B]">
-                  <div className="h-full w-[94%] rounded-full bg-[#0F6B56] dark:bg-[#8FD43D]" />
+                  <div className="h-full w-[94%] rounded-full bg-[#8FD43D]" />
                 </div>
                 <span className="font-data text-[11px] font-semibold text-[#141816] dark:text-[#F2F4F3]">
                   94%
@@ -236,7 +236,7 @@ function DiagnoseMockup() {
       <div className="flex flex-col justify-between rounded-2xl border border-[#E5E2DA] bg-white p-4 dark:border-[#262E2B] dark:bg-[#161B19] md:col-span-6">
         <div className="flex items-center justify-between border-b border-[#E5E2DA] pb-2.5 dark:border-[#262E2B]">
           <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#141816] dark:text-[#F2F4F3]">
-            <MessageSquare className="size-3.5 text-[#0F6B56] dark:text-[#8FD43D]" />
+            <MessageSquare className="size-3.5 text-[#8FD43D]" />
             Context-Aware AI Chat
           </span>
           <span className="font-data text-[10px] text-[#6B756F] dark:text-[#7E8A84]">
@@ -244,7 +244,7 @@ function DiagnoseMockup() {
           </span>
         </div>
         <div className="my-3 space-y-2.5 text-xs">
-          <div className="ml-auto max-w-[85%] rounded-2xl rounded-br-sm bg-[#141816] px-3 py-2 text-white dark:bg-[#8FD43D] dark:text-[#0E1110]">
+          <div className="ml-auto max-w-[85%] rounded-2xl rounded-br-sm bg-[#8FD43D] px-3 py-2 text-[#0E1110]">
             What should I remove first so it doesn’t spread?
           </div>
           <div className="max-w-[92%] rounded-2xl rounded-bl-sm bg-[#F3F1EC] px-3 py-2.5 leading-relaxed text-[#2B332F] dark:bg-[#1E2522] dark:text-[#D5DDD9]">
@@ -255,7 +255,7 @@ function DiagnoseMockup() {
         </div>
         <div className="flex items-center justify-between rounded-xl border border-[#E5E2DA] bg-[#F8F7F4] px-3 py-2 text-[11px] text-[#6B756F] dark:border-[#262E2B] dark:bg-[#0E1110] dark:text-[#7E8A84]">
           <span>Diagnosis stays attached automatically…</span>
-          <Send className="size-3.5 text-[#0F6B56] dark:text-[#8FD43D]" />
+          <Send className="size-3.5 text-[#8FD43D]" />
         </div>
       </div>
     </div>
@@ -285,7 +285,7 @@ function PlantDoctorMockup() {
           </p>
         </div>
         <div className="mt-3 flex items-center gap-2 rounded-xl border border-[#E5E2DA] bg-white px-3 py-2.5 text-xs dark:border-[#262E2B] dark:bg-[#161B19]">
-          <ImagePlus className="size-4 text-[#0F6B56] dark:text-[#8FD43D]" />
+          <ImagePlus className="size-4 text-[#8FD43D]" />
           <span className="text-[#4D5651] dark:text-[#9CA8A2]">
             Attach JPEG, PNG or WebP (≤ 5 MB)
           </span>
@@ -297,12 +297,12 @@ function PlantDoctorMockup() {
           <span className="text-xs font-semibold text-[#141816] dark:text-[#F2F4F3]">
             Consultation Thread
           </span>
-          <span className="font-data rounded-full bg-[#0F6B56]/10 px-2 py-0.5 text-[10px] font-medium text-[#0F6B56] dark:bg-[#8FD43D]/15 dark:text-[#8FD43D]">
+          <span className="font-data rounded-full bg-[#8FD43D]/15 px-2 py-0.5 text-[10px] font-medium text-[#8FD43D]">
             Stored in DB
           </span>
         </div>
         <div className="my-3 space-y-2.5 text-xs">
-          <div className="ml-auto max-w-[82%] rounded-2xl rounded-br-sm bg-[#0F6B56] px-3 py-2 text-white dark:bg-[#8FD43D] dark:text-[#0E1110]">
+          <div className="ml-auto max-w-[82%] rounded-2xl rounded-br-sm bg-[#8FD43D] px-3 py-2 text-[#0E1110]">
             Attaching a close-up — yellowing started on lower tomato leaves
             after rain.
           </div>
@@ -318,7 +318,7 @@ function PlantDoctorMockup() {
         </div>
         <div className="flex items-center justify-between rounded-xl border border-[#E5E2DA] bg-[#F8F7F4] px-3 py-2 text-[11px] text-[#6B756F] dark:border-[#262E2B] dark:bg-[#0E1110] dark:text-[#7E8A84]">
           <span>Separate Doctor Portal keeps roles isolated</span>
-          <ArrowRight className="size-3.5 text-[#0F6B56] dark:text-[#8FD43D]" />
+          <ArrowRight className="size-3.5 text-[#8FD43D]" />
         </div>
       </div>
     </div>
@@ -347,7 +347,7 @@ export default function PillarShowcase() {
                 type="button"
                 aria-selected={selected}
                 onClick={() => setActive(pillar.id)}
-                className={`inline-flex cursor-pointer items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B56] dark:focus-visible:ring-[#8FD43D] ${
+                className={`inline-flex cursor-pointer items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8FD43D] ${
                   selected
                     ? "bg-white text-[#141816] shadow-sm dark:bg-[#1E2522] dark:text-[#F2F4F3]"
                     : "text-[#555F59] hover:text-[#141816] dark:text-[#9CA8A2] dark:hover:text-[#F2F4F3]"
@@ -358,7 +358,7 @@ export default function PillarShowcase() {
                     selected
                       ? pillar.accent === "amber"
                         ? "text-[#C86D3B] dark:text-[#E59560]"
-                        : "text-[#0F6B56] dark:text-[#8FD43D]"
+                        : "text-[#8FD43D]"
                       : "opacity-70"
                   }`}
                 />
@@ -370,7 +370,7 @@ export default function PillarShowcase() {
 
         <Link
           href={current.href}
-          className="inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-[#0F6B56] transition-colors hover:text-[#0B5343] dark:text-[#8FD43D] dark:hover:text-[#B1E76D]"
+          className="inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-[#8FD43D] transition-colors hover:text-[#A3E057] dark:hover:text-[#B1E76D]"
         >
           {current.cta}
           <ArrowUpRight className="size-4" />
@@ -394,7 +394,7 @@ export default function PillarShowcase() {
                 key={bullet}
                 className="flex items-start gap-2.5 text-sm text-[#2B332F] dark:text-[#D5DDD9]"
               >
-                <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#0F6B56] dark:text-[#8FD43D]" />
+                <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#8FD43D]" />
                 <span>{bullet}</span>
               </li>
             ))}

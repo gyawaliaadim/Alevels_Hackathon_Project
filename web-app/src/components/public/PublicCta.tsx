@@ -15,7 +15,7 @@ export default function PublicCta({
       <div className="relative overflow-hidden rounded-3xl border border-[#141816]/10 bg-[#141816] px-6 py-12 text-white sm:px-10 md:flex md:items-center md:justify-between md:gap-10 md:px-14 md:py-14 dark:border-[#262E2B] dark:bg-[#161B19]">
         <div
           aria-hidden
-          className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#0F6B56]/45 blur-3xl dark:bg-[#8FD43D]/20"
+          className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-[#8FD43D]/25 blur-3xl dark:bg-[#8FD43D]/20"
         />
         <div
           aria-hidden

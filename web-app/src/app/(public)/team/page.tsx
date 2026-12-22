@@ -23,10 +23,10 @@ const TEAM = [
     image: "/aadim.png",
   },
   {
-    name: "Aayam Neupane",
+    name: "Aarush Sapkota",
     role: "Frontend & Product Design",
     bio: "Designed the AgroDoc interface across Preventive Shield mapping, AI diagnostics, and the farmer/doctor consultation workspaces.",
-    image: "/aayam.png",
+    image: "/aarush.png",
   },
   {
     name: "Akshat",
@@ -58,7 +58,7 @@ export default function TeamPage() {
           title={
             <>
               Built by four people who want{" "}
-              <span className="text-[#0F6B56] dark:text-[#8FD43D]">
+              <span className="text-[#8FD43D]">
                 growers to act sooner.
               </span>
             </>
@@ -99,7 +99,7 @@ export default function TeamPage() {
 
       <section className="mx-auto max-w-6xl px-5 pb-16 pt-4 md:px-8">
         <div className="rounded-3xl border border-[#E5E2DA] bg-white p-6 dark:border-[#262E2B] dark:bg-[#161B19] md:p-8">
-          <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#0F6B56] dark:text-[#8FD43D]">
+          <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#8FD43D]">
             Technology Stack
           </p>
           <h3 className="font-display mt-2 text-2xl font-semibold text-[#141816] dark:text-[#F2F4F3]">

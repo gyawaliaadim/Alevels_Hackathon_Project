@@ -23,13 +23,13 @@ export default function Topbar() {
         <Link
           href="/"
           onClick={() => setOpen(false)}
-          className="flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B56] dark:focus-visible:ring-[#8FD43D]"
+          className="flex items-center gap-2.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8FD43D]"
         >
-          <span className="grid size-8 place-items-center rounded-xl bg-[#0F6B56] text-white shadow-sm dark:bg-[#8FD43D] dark:text-[#0E1110]">
+          <span className="grid size-8 place-items-center rounded-xl bg-[#8FD43D] text-[#0E1110] shadow-sm">
             <Sprout className="size-4.5" strokeWidth={2.2} />
           </span>
           <span className="font-display text-lg font-semibold tracking-tight text-[#141816] dark:text-[#F2F4F3]">
-            Agro<span className="text-[#0F6B56] dark:text-[#8FD43D]">Doc</span>
+            Agro<span className="text-[#8FD43D]">Doc</span>
           </span>
         </Link>
 
@@ -44,7 +44,7 @@ export default function Topbar() {
                 key={link.href}
                 href={link.href}
                 aria-current={active ? "page" : undefined}
-                className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B56] dark:focus-visible:ring-[#8FD43D] ${
+                className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8FD43D] ${
                   active
                     ? "bg-[#141816] text-white dark:bg-[#F2F4F3] dark:text-[#0E1110]"
                     : "text-[#4D5651] hover:text-[#141816] dark:text-[#9CA8A2] dark:hover:text-[#F2F4F3]"
@@ -60,7 +60,7 @@ export default function Topbar() {
           <ToggleTheme padding={2} />
           <Link
             href="/dashboard/diagnose"
-            className="hidden items-center gap-1.5 rounded-full bg-[#0F6B56] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#0B5343] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B56] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F8F7F4] dark:bg-[#8FD43D] dark:text-[#0E1110] dark:hover:bg-[#9EDD51] dark:focus-visible:ring-[#8FD43D] dark:focus-visible:ring-offset-[#0E1110] sm:inline-flex"
+            className="hidden items-center gap-1.5 rounded-full bg-[#8FD43D] px-4 py-2 text-sm font-semibold text-[#0E1110] transition-colors hover:bg-[#A3E057] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8FD43D] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F8F7F4] dark:focus-visible:ring-offset-[#0E1110] sm:inline-flex"
           >
             Launch AgroDoc
             <ArrowUpRight className="size-4" />
@@ -101,7 +101,7 @@ export default function Topbar() {
           <Link
             href="/dashboard/diagnose"
             onClick={() => setOpen(false)}
-            className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#0F6B56] px-4 py-2.5 text-sm font-semibold text-white dark:bg-[#8FD43D] dark:text-[#0E1110]"
+            className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#8FD43D] px-4 py-2.5 text-sm font-semibold text-[#0E1110]"
           >
             Launch AgroDoc
             <ArrowUpRight className="size-4" />

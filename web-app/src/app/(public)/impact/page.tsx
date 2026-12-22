@@ -39,7 +39,7 @@ const TIMELINE = [
     step: "01",
     title: "Subtle early signs",
     body: "Small lesions or discoloration appear on lower leaves and are easy to miss during busy field checks.",
-    dot: "bg-[#0F6B56] dark:bg-[#8FD43D]",
+    dot: "bg-[#8FD43D]",
   },
   {
     step: "02",
@@ -143,7 +143,7 @@ export default function ImpactPage() {
               <p className="font-data text-[10px] uppercase tracking-[0.16em] text-[#6B756F] dark:text-[#7E8A84]">
                 {stat.kicker}
               </p>
-              <p className="font-display mt-3 text-4xl font-semibold leading-none tracking-tight text-[#0F6B56] dark:text-[#8FD43D] sm:text-5xl">
+              <p className="font-display mt-3 text-4xl font-semibold leading-none tracking-tight text-[#8FD43D] sm:text-5xl">
                 {stat.value}
               </p>
               <p className="mt-3 text-sm leading-relaxed text-[#4D5651] dark:text-[#9CA8A2]">
@@ -229,7 +229,7 @@ export default function ImpactPage() {
                     key={a.title}
                     className="flex items-start gap-3.5 rounded-2xl border border-[#E5E2DA] bg-white p-4 dark:border-[#262E2B] dark:bg-[#161B19]"
                   >
-                    <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-[#0F6B56]/10 text-[#0F6B56] dark:bg-[#8FD43D]/15 dark:text-[#8FD43D]">
+                    <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-[#8FD43D]/15 text-[#8FD43D]">
                       <Icon className="size-4" />
                     </span>
                     <div>
@@ -248,7 +248,7 @@ export default function ImpactPage() {
 
           <div className="lg:col-span-7">
             <div className="h-full rounded-3xl border border-[#E5E2DA] bg-white p-6 dark:border-[#262E2B] dark:bg-[#161B19] md:p-8">
-              <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#0F6B56] dark:text-[#8FD43D]">
+              <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#8FD43D]">
                 Before & After
               </p>
               <h3 className="font-display mt-2 text-2xl font-semibold text-[#141816] dark:text-[#F2F4F3]">
@@ -265,7 +265,7 @@ export default function ImpactPage() {
                         <AlertCircle className="mt-0.5 size-3.5 shrink-0 text-[#C86D3B] dark:text-[#E59560]" />
                         <span>{shift.before}</span>
                       </p>
-                      <p className="flex items-start gap-2 rounded-xl bg-[#0F6B56]/8 px-3 py-2 text-xs font-medium text-[#0B5343] dark:bg-[#8FD43D]/12 dark:text-[#BCEB82]">
+                      <p className="flex items-start gap-2 rounded-xl bg-[#8FD43D]/15 px-3 py-2 text-xs font-medium text-[#0E1110] dark:bg-[#8FD43D]/12 dark:text-[#BCEB82]">
                         <CheckCircle2 className="mt-0.5 size-3.5 shrink-0" />
                         <span>{shift.after}</span>
                       </p>

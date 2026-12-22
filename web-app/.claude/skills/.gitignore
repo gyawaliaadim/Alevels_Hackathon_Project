@@ -1,4 +1,4 @@
 # pnpm
-/dotenv
-/dotenvx
+/pnpm-dotenv-dotenv
+/pnpm-dotenv-dotenvx
 # pnpm end

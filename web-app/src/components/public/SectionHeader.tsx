@@ -14,7 +14,7 @@ export default function SectionHeader({
   const centered = align === "center";
   return (
     <div className={centered ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}>
-      <p className="font-data inline-flex items-center gap-2 rounded-full border border-[#E5E2DA] bg-white px-3 py-1 text-[11px] font-medium uppercase tracking-[0.16em] text-[#0F6B56] dark:border-[#262E2B] dark:bg-[#161B19] dark:text-[#8FD43D]">
+      <p className="font-data inline-flex items-center gap-2 rounded-full border border-[#E5E2DA] bg-white px-3 py-1 text-[11px] font-medium uppercase tracking-[0.16em] text-[#8FD43D] dark:border-[#262E2B] dark:bg-[#161B19]">
         <span className="size-1.5 rounded-full bg-[#C86D3B] dark:bg-[#E59560]" />
         {eyebrow}
       </p>

@@ -81,7 +81,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden">
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[520px] bg-[radial-gradient(ellipse_75%_60%_at_50%_-10%,rgba(15,107,86,0.14),transparent_70%)] dark:bg-[radial-gradient(ellipse_75%_60%_at_50%_-10%,rgba(143,212,61,0.16),transparent_70%)]"
+          className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-[520px] bg-[radial-gradient(ellipse_75%_60%_at_50%_-10%,rgba(143,212,61,0.16),transparent_70%)] dark:bg-[radial-gradient(ellipse_75%_60%_at_50%_-10%,rgba(143,212,61,0.16),transparent_70%)]"
         />
         <div
           aria-hidden
@@ -90,7 +90,7 @@ export default function HomePage() {
 
         <div className="mx-auto max-w-6xl px-5 pb-12 pt-14 text-center md:px-8 md:pb-16 md:pt-20">
           <div className="kl-rise inline-flex items-center gap-2 rounded-full border border-[#E5E2DA] bg-white/90 px-3.5 py-1.5 text-xs font-medium text-[#37403B] shadow-xs dark:border-[#262E2B] dark:bg-[#161B19]/90 dark:text-[#C5CFC9]">
-            <span className="size-2 rounded-full bg-[#0F6B56] dark:bg-[#8FD43D]" />
+            <span className="size-2 rounded-full bg-[#8FD43D]" />
             <span>Prevent</span>
             <span className="text-[#B8B4AA] dark:text-[#424E49]">·</span>
             <span>Diagnose</span>
@@ -100,7 +100,7 @@ export default function HomePage() {
 
           <h1 className="kl-rise font-display mx-auto mt-6 max-w-4xl text-4xl font-semibold leading-[1.03] tracking-tight text-[#141816] dark:text-[#F2F4F3] sm:text-6xl lg:text-[4.25rem]">
             Complete crop health,{" "}
-            <span className="text-[#0F6B56] dark:text-[#8FD43D]">
+            <span className="text-[#8FD43D]">
               from first risk signal
             </span>{" "}
             to expert care.
@@ -115,14 +115,14 @@ export default function HomePage() {
           <div className="kl-rise kl-rise-2 mt-8 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/dashboard/diagnose"
-              className="inline-flex items-center gap-2 rounded-full bg-[#0F6B56] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#0B5343] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B56] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F8F7F4] dark:bg-[#8FD43D] dark:text-[#0E1110] dark:hover:bg-[#A3E057] dark:focus-visible:ring-[#8FD43D] dark:focus-visible:ring-offset-[#0E1110]"
+              className="inline-flex items-center gap-2 rounded-full bg-[#8FD43D] px-6 py-3 text-sm font-semibold text-[#0E1110] shadow-sm transition hover:bg-[#A3E057] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8FD43D] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F8F7F4] dark:focus-visible:ring-offset-[#0E1110]"
             >
               Launch AgroDoc
               <ArrowUpRight className="size-4" />
             </Link>
             <Link
               href="/platform"
-              className="inline-flex items-center gap-2 rounded-full border border-[#D8D4CA] bg-white px-6 py-3 text-sm font-semibold text-[#141816] transition hover:border-[#0F6B56]/40 hover:bg-[#F3F1EC] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0F6B56] dark:border-[#2C3632] dark:bg-[#161B19] dark:text-[#F2F4F3] dark:hover:bg-[#1E2522]"
+              className="inline-flex items-center gap-2 rounded-full border border-[#D8D4CA] bg-white px-6 py-3 text-sm font-semibold text-[#141816] transition hover:border-[#8FD43D]/55 hover:bg-[#F3F1EC] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#8FD43D] dark:border-[#2C3632] dark:bg-[#161B19] dark:text-[#F2F4F3] dark:hover:bg-[#1E2522]"
             >
               Explore Platform
               <ArrowRight className="size-4" />
@@ -137,9 +137,9 @@ export default function HomePage() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="group flex items-center gap-3 rounded-2xl border border-[#E5E2DA] bg-white/85 px-4 py-3 text-left transition hover:-translate-y-0.5 hover:border-[#0F6B56]/40 hover:shadow-sm dark:border-[#262E2B] dark:bg-[#161B19]/85 dark:hover:border-[#8FD43D]/45"
+                  className="group flex items-center gap-3 rounded-2xl border border-[#E5E2DA] bg-white/85 px-4 py-3 text-left transition hover:-translate-y-0.5 hover:border-[#8FD43D]/55 hover:shadow-sm dark:border-[#262E2B] dark:bg-[#161B19]/85 dark:hover:border-[#8FD43D]/45"
                 >
-                  <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-[#0F6B56]/10 text-[#0F6B56] transition group-hover:bg-[#0F6B56] group-hover:text-white dark:bg-[#8FD43D]/15 dark:text-[#8FD43D] dark:group-hover:bg-[#8FD43D] dark:group-hover:text-[#0E1110]">
+                  <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-[#8FD43D]/15 text-[#8FD43D] transition group-hover:bg-[#8FD43D] group-hover:text-[#0E1110]">
                     <Icon className="size-4" />
                   </span>
                   <span className="min-w-0">
@@ -175,7 +175,7 @@ export default function HomePage() {
           <div className="rounded-3xl border border-[#E5E2DA] bg-white p-6 dark:border-[#262E2B] dark:bg-[#161B19] md:col-span-7 md:p-8">
             <div className="flex flex-wrap items-start justify-between gap-4">
               <div>
-                <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#0F6B56] dark:text-[#8FD43D]">
+                <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#8FD43D]">
                   Model Coverage
                 </p>
                 <h3 className="font-display mt-2 text-3xl font-semibold tracking-tight text-[#141816] dark:text-[#F2F4F3]">
@@ -204,22 +204,22 @@ export default function HomePage() {
           </div>
 
           {/* Global context stat card */}
-          <div className="flex flex-col justify-between rounded-3xl border border-[#141816]/10 bg-[#0F6B56] p-6 text-white dark:border-[#262E2B] dark:bg-[#1E3114] md:col-span-5 md:p-8">
-            <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#C6EE93]">
+          <div className="flex flex-col justify-between rounded-3xl border border-[#141816]/10 bg-[#8FD43D] p-6 text-[#0E1110] dark:border-[#262E2B] dark:bg-[#1E3114] dark:text-white md:col-span-5 md:p-8">
+            <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#0E1110]/75 dark:text-[#C6EE93]">
               Why it matters · FAO
             </p>
             <div className="my-6">
               <p className="font-display text-5xl font-semibold leading-none tracking-tight sm:text-6xl">
                 Up to 40%
               </p>
-              <p className="mt-3 text-sm leading-relaxed text-white/85">
+              <p className="mt-3 text-sm leading-relaxed text-[#0E1110]/85 dark:text-white/85">
                 of global crop production is lost to pests and diseases every
                 year, costing the economy over $220B annually.
               </p>
             </div>
             <Link
               href="/impact"
-              className="inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-[#D3F3A8] transition hover:text-white"
+              className="inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-[#0E1110] transition hover:opacity-75 dark:text-[#D3F3A8] dark:hover:text-white dark:hover:opacity-100"
             >
               Read the impact breakdown
               <ArrowRight className="size-4" />
@@ -242,7 +242,7 @@ export default function HomePage() {
 
           {/* Feature 2 */}
           <div className="rounded-3xl border border-[#E5E2DA] bg-white p-6 dark:border-[#262E2B] dark:bg-[#161B19] md:col-span-4">
-            <span className="grid size-10 place-items-center rounded-2xl bg-[#0F6B56]/12 text-[#0F6B56] dark:bg-[#8FD43D]/15 dark:text-[#8FD43D]">
+            <span className="grid size-10 place-items-center rounded-2xl bg-[#8FD43D]/15 text-[#8FD43D]">
               <Bot className="size-5" />
             </span>
             <h3 className="font-display mt-5 text-xl font-semibold text-[#141816] dark:text-[#F2F4F3]">
@@ -279,14 +279,14 @@ export default function HomePage() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="group flex flex-col justify-between rounded-3xl border border-[#E5E2DA] bg-white p-6 transition hover:-translate-y-0.5 hover:border-[#0F6B56]/40 hover:shadow-md dark:border-[#262E2B] dark:bg-[#161B19] dark:hover:border-[#8FD43D]/45"
+                className="group flex flex-col justify-between rounded-3xl border border-[#E5E2DA] bg-white p-6 transition hover:-translate-y-0.5 hover:border-[#8FD43D]/55 hover:shadow-md dark:border-[#262E2B] dark:bg-[#161B19] dark:hover:border-[#8FD43D]/45"
               >
                 <div>
                   <div className="flex items-center justify-between">
-                    <span className="grid size-10 place-items-center rounded-2xl bg-[#F3F1EC] text-[#0F6B56] dark:bg-[#1E2522] dark:text-[#8FD43D]">
+                    <span className="grid size-10 place-items-center rounded-2xl bg-[#F3F1EC] text-[#8FD43D] dark:bg-[#1E2522]">
                       <Icon className="size-5" />
                     </span>
-                    <ArrowRight className="size-4 text-[#7A847E] transition-transform group-hover:translate-x-1 group-hover:text-[#0F6B56] dark:group-hover:text-[#8FD43D]" />
+                    <ArrowRight className="size-4 text-[#7A847E] transition-transform group-hover:translate-x-1 group-hover:text-[#8FD43D]" />
                   </div>
                   <h3 className="font-display mt-5 text-2xl font-semibold text-[#141816] dark:text-[#F2F4F3]">
                     {item.title}

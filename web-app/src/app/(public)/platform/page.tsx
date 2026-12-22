@@ -48,7 +48,7 @@ const PILLAR_DETAILS = [
     href: "/dashboard/diagnose",
     cta: "Open Diagnose",
     icon: ScanLine,
-    accent: "text-[#0F6B56] bg-[#0F6B56]/12 dark:text-[#8FD43D] dark:bg-[#8FD43D]/15",
+    accent: "text-[#8FD43D] bg-[#8FD43D]/15",
     points: [
       "Browser-based 1:1 crop tool before inference",
       "14 crops, 38 disease/healthy classes + background filter",
@@ -122,7 +122,7 @@ export default function PlatformPage() {
           title={
             <>
               Three connected tools.{" "}
-              <span className="text-[#0F6B56] dark:text-[#8FD43D]">
+              <span className="text-[#8FD43D]">
                 One crop health workflow.
               </span>
             </>
@@ -160,10 +160,10 @@ export default function PlatformPage() {
                 </p>
                 <Link
                   href={pillar.href}
-                  className="mt-6 inline-flex items-center gap-1.5 rounded-full border border-[#D8D4CA] bg-[#F8F7F4] px-4 py-2 text-sm font-semibold text-[#141816] transition hover:border-[#0F6B56]/40 hover:bg-[#EFECE6] dark:border-[#2C3632] dark:bg-[#0E1110] dark:text-[#F2F4F3] dark:hover:bg-[#1E2522]"
+                  className="mt-6 inline-flex items-center gap-1.5 rounded-full border border-[#D8D4CA] bg-[#F8F7F4] px-4 py-2 text-sm font-semibold text-[#141816] transition hover:border-[#8FD43D]/55 hover:bg-[#EFECE6] dark:border-[#2C3632] dark:bg-[#0E1110] dark:text-[#F2F4F3] dark:hover:bg-[#1E2522]"
                 >
                   {pillar.cta}
-                  <ArrowUpRight className="size-4 text-[#0F6B56] dark:text-[#8FD43D]" />
+                  <ArrowUpRight className="size-4 text-[#8FD43D]" />
                 </Link>
               </div>
 
@@ -177,7 +177,7 @@ export default function PlatformPage() {
                       key={point}
                       className="flex items-start gap-2.5 text-sm text-[#2B332F] dark:text-[#D5DDD9]"
                     >
-                      <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-[#0F6B56] dark:bg-[#8FD43D]" />
+                      <span className="mt-1.5 size-1.5 shrink-0 rounded-full bg-[#8FD43D]" />
                       <span>{point}</span>
                     </li>
                   ))}
@@ -208,7 +208,7 @@ export default function PlatformPage() {
                   <span className="font-data text-xs font-semibold text-[#C86D3B] dark:text-[#E59560]">
                     {node.step}
                   </span>
-                  <Icon className="size-4 text-[#0F6B56] dark:text-[#8FD43D]" />
+                  <Icon className="size-4 text-[#8FD43D]" />
                 </div>
                 <p className="font-data mt-5 text-[10px] uppercase tracking-[0.14em] text-[#6B756F] dark:text-[#7E8A84]">
                   {node.layer}
@@ -226,7 +226,7 @@ export default function PlatformPage() {
 
         {/* Data model strip */}
         <div className="mt-6 rounded-3xl border border-[#E5E2DA] bg-white p-6 dark:border-[#262E2B] dark:bg-[#161B19] md:p-8">
-          <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#0F6B56] dark:text-[#8FD43D]">
+          <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#8FD43D]">
             Database Schema · engine/app/schemas.py
           </p>
           <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -238,7 +238,7 @@ export default function PlatformPage() {
                   className="rounded-2xl border border-[#E5E2DA] bg-[#F8F7F4] p-4 dark:border-[#262E2B] dark:bg-[#0E1110]"
                 >
                   <div className="flex items-center gap-2">
-                    <Icon className="size-4 text-[#0F6B56] dark:text-[#8FD43D]" />
+                    <Icon className="size-4 text-[#8FD43D]" />
                     <code className="font-data text-xs font-semibold text-[#141816] dark:text-[#F2F4F3]">
                       {t.name}
                     </code>

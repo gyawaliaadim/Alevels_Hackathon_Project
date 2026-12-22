@@ -21,12 +21,12 @@ export default function Footer() {
         <div className="grid gap-10 md:grid-cols-[1.6fr_1fr_1fr]">
           <div>
             <Link href="/" className="inline-flex items-center gap-2.5">
-              <span className="grid size-8 place-items-center rounded-xl bg-[#0F6B56] text-white dark:bg-[#8FD43D] dark:text-[#0E1110]">
+              <span className="grid size-8 place-items-center rounded-xl bg-[#8FD43D] text-[#0E1110]">
                 <Sprout className="size-4.5" strokeWidth={2.2} />
               </span>
               <span className="font-display text-lg font-semibold tracking-tight text-[#141816] dark:text-[#F2F4F3]">
                 Agro
-                <span className="text-[#0F6B56] dark:text-[#8FD43D]">Doc</span>
+                <span className="text-[#8FD43D]">Doc</span>
               </span>
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-[#555F59] dark:text-[#9CA8A2]">
@@ -48,7 +48,7 @@ export default function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="inline-flex items-center gap-1 text-sm font-medium text-[#37403B] transition-colors hover:text-[#0F6B56] dark:text-[#C5CFC9] dark:hover:text-[#8FD43D]"
+                    className="inline-flex items-center gap-1 text-sm font-medium text-[#37403B] transition-colors hover:text-[#8FD43D] dark:text-[#C5CFC9]"
                   >
                     {item.label}
                     <ArrowUpRight className="size-3.5 opacity-60" />
@@ -67,7 +67,7 @@ export default function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-sm font-medium text-[#37403B] transition-colors hover:text-[#0F6B56] dark:text-[#C5CFC9] dark:hover:text-[#8FD43D]"
+                    className="text-sm font-medium text-[#37403B] transition-colors hover:text-[#8FD43D] dark:text-[#C5CFC9]"
                   >
                     {item.label}
                   </Link>
