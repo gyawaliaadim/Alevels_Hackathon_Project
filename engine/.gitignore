@@ -1,0 +1,17 @@
+model_files
+Plant_Disease_Prediction_Dataset
+datasets
+.venv
+Dataset
+
+Dataset
+outputs
+**/__pycache__/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+bin/
