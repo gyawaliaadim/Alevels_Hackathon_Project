@@ -1,108 +1,211 @@
 import type { Metadata } from "next";
-import PageHeader from "../PageHeader";
-import CtaBand from "../CtaBand";
+import { AlertCircle, CheckCircle2, Compass, Globe, Leaf, Sprout } from "lucide-react";
+import PublicCta from "@/components/public/PublicCta";
+import SectionHeader from "@/components/public/SectionHeader";
 
 export const metadata: Metadata = {
-  title: "The impact · KhetiLens",
+  title: "Impact",
   description:
-    "Who KhetiLens helps, what changes for them, and how we’ll measure it.",
+    "Why early crop health intelligence matters, who AgroDoc serves, verified model coverage, and what changes for growers.",
 };
 
-const AUDIENCES = [
+const PROBLEM_STATS = [
   {
-    who: "Smallholder farmers",
-    what: "Expert-level first guidance without travel or waiting.",
+    value: "Up to 40%",
+    label: "of global crop production is lost to pests and diseases every year.",
+    kicker: "Annual crop loss",
   },
   {
-    who: "Home and community gardeners",
-    what: "Confidence in what’s wrong and what to do next.",
+    value: "$220B+",
+    label: "is what plant diseases cost the global economy annually.",
+    kicker: "Economic impact",
   },
   {
-    who: "Agricultural extension workers",
-    what: "A fast first-pass tool to support field visits.",
+    value: "80%",
+    label: "of daily human calories come directly or indirectly from plants.",
+    kicker: "Food security",
+  },
+];
+
+const MODEL_STATS = [
+  { value: "14", label: "Supported crop species" },
+  { value: "26", label: "Distinct disease classes" },
+  { value: "12", label: "Healthy leaf baselines" },
+  { value: "1", label: "Non-leaf background check" },
+];
+
+const TIMELINE = [
+  {
+    step: "01",
+    title: "Subtle early signs",
+    body: "Small lesions or discoloration appear on lower leaves and are easy to miss during busy field checks.",
+    dot: "bg-[#0F6B56] dark:bg-[#8FD43D]",
   },
   {
-    who: "Students and learners",
-    what: "An accessible way to understand plant pathology.",
+    step: "02",
+    title: "Ambiguous symptoms",
+    body: "Fungal spots, nutrient stress, and pest damage often look alike—and specialists may be hours away.",
+    dot: "bg-[#C86D3B] dark:bg-[#E59560]",
+  },
+  {
+    step: "03",
+    title: "Costly guesswork",
+    body: "Applying the wrong treatment wastes money and increases unnecessary chemical runoff.",
+    dot: "bg-[#B5542D] dark:bg-[#D97757]",
+  },
+  {
+    step: "04",
+    title: "Preventable yield loss",
+    body: "By the time the issue is obvious, damage has already spread across neighboring rows.",
+    dot: "bg-[#141816] dark:bg-[#F2F4F3]",
   },
 ];
 
 const SHIFTS = [
   {
-    task: "Identifying the problem",
-    before: "Guess by eye, or wait for an expert",
-    after: "A diagnosis from one photo, in seconds",
+    task: "Early field awareness",
+    before: "No record of which plot showed early symptoms",
+    after: "Coordinates pinned with preventive scouting notes",
   },
   {
-    task: "Finding advice",
-    before: "Generic search results",
-    after: "Guidance tied to your exact diagnosis",
+    task: "Identifying the issue",
+    before: "Guess by eye or wait days for a site visit",
+    after: "Leaf scan classification across 38 crop/condition classes",
   },
   {
-    task: "Choosing a treatment",
-    before: "Trial and error",
-    after: "Targeted options, organic first",
+    task: "Getting action steps",
+    before: "Generic search results detached from the crop",
+    after: "AI assistant briefed automatically with the saved diagnosis",
   },
   {
-    task: "Following up",
-    before: "Start over every time",
-    after: "Ask follow-ups in the same conversation",
+    task: "Escalating hard cases",
+    before: "Unstructured calls with no shared photo history",
+    after: "Direct PlantDoctor thread with stored photos and replies",
   },
 ];
 
-// TODO: fill these in with real numbers before the demo.
-const METRICS = [
-  { label: "Model accuracy on held-out test images", value: "—" },
-  { label: "Crops and diseases supported", value: "—" },
-  { label: "Time from photo to diagnosis", value: "—" },
-  { label: "Pilot users who gave feedback", value: "—" },
-];
-
-const LIMITS = [
-  "The model only recognises the diseases it was trained on.",
-  "Photo quality affects accuracy, so blurry or distant shots can mislead it.",
-  "Results are guidance, not a replacement for an expert opinion.",
+const AUDIENCES = [
+  {
+    title: "Smallholder farmers",
+    body: "Fast first-pass diagnosis, preventive notes, and direct access to a pathologist without losing a day to travel.",
+    icon: Sprout,
+  },
+  {
+    title: "Home & community growers",
+    body: "Clarity on why leaves are yellowing or spotting before investing in treatments.",
+    icon: Leaf,
+  },
+  {
+    title: "Extension officers",
+    body: "A structured second-opinion workspace that keeps leaf imagery and consultation history organized.",
+    icon: Compass,
+  },
+  {
+    title: "Students & researchers",
+    body: "A practical, transparent way to inspect real PlantVillage disease classes and plant pathology workflows.",
+    icon: Globe,
+  },
 ];
 
 const ROADMAP = [
-  "More crops and diseases",
-  "Local-language support",
-  "Offline mode for low-connectivity areas",
-  "Outbreak mapping by region",
-  "A dashboard for extension officers",
+  "Live weather and regional outbreak feeds for Preventive Shield",
+  "Expanded crop & disease datasets beyond PlantVillage",
+  "Local-language voice and text guidance",
+  "Multi-doctor triage queue and farmer case assignment",
+  "Offline-first capture for low-connectivity fields",
 ];
 
 export default function ImpactPage() {
   return (
-    <main>
-      <PageHeader
-        eyebrow="The impact"
-        title={
-          <>
-            Earlier detection. Smarter treatment.{" "}
-            <span className="italic text-[#AEF058]">Better harvests.</span>
-          </>
-        }
-        lede="The goal is simple: put expert-style first guidance in anyone’s pocket, so problems are caught while they’re still small."
-      />
+    <main className="w-full">
+      {/* Header */}
+      <section className="mx-auto max-w-6xl px-5 pb-12 pt-14 md:px-8 md:pb-16 md:pt-20">
+        <SectionHeader
+          eyebrow="Problem & Impact"
+          title={
+            <>
+              Crop disease is quiet until it’s{" "}
+              <span className="text-[#C86D3B] dark:text-[#E59560]">
+                too expensive to ignore.
+              </span>
+            </>
+          }
+          description="The hardest part of protecting a harvest is rarely the cure—it’s recognizing the threat early, acting accurately, and reaching an expert when you need one."
+        />
 
-      {/* Who it helps */}
-      <section className="bg-[#FAF8ED] py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-5 md:px-8">
-          <p className="font-data text-[11px] uppercase tracking-[0.18em] text-[#08671E]">
-            Who it helps
+        {/* Problem stats bento */}
+        <div className="mt-10 grid gap-4 md:grid-cols-3">
+          {PROBLEM_STATS.map((stat) => (
+            <div
+              key={stat.kicker}
+              className="rounded-3xl border border-[#E5E2DA] bg-white p-6 dark:border-[#262E2B] dark:bg-[#161B19] md:p-7"
+            >
+              <p className="font-data text-[10px] uppercase tracking-[0.16em] text-[#6B756F] dark:text-[#7E8A84]">
+                {stat.kicker}
+              </p>
+              <p className="font-display mt-3 text-4xl font-semibold leading-none tracking-tight text-[#0F6B56] dark:text-[#8FD43D] sm:text-5xl">
+                {stat.value}
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-[#4D5651] dark:text-[#9CA8A2]">
+                {stat.label}
+              </p>
+            </div>
+          ))}
+        </div>
+        <p className="font-data mt-4 text-[10px] uppercase tracking-[0.16em] text-[#7A847E] dark:text-[#6E7A74]">
+          Source: Food and Agriculture Organization (FAO)
+        </p>
+      </section>
+
+      {/* Delay timeline */}
+      <section className="mx-auto max-w-6xl px-5 py-12 md:px-8">
+        <SectionHeader
+          eyebrow="Why timing matters"
+          title="How a small spot becomes a lost harvest."
+        />
+        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {TIMELINE.map((item) => (
+            <div
+              key={item.step}
+              className="rounded-3xl border border-[#E5E2DA] bg-white p-6 dark:border-[#262E2B] dark:bg-[#161B19]"
+            >
+              <div className="flex items-center justify-between">
+                <span className="font-data text-xs font-semibold text-[#6B756F] dark:text-[#7E8A84]">
+                  Stage {item.step}
+                </span>
+                <span className={`size-2.5 rounded-full ${item.dot}`} />
+              </div>
+              <h3 className="font-display mt-4 text-xl font-semibold text-[#141816] dark:text-[#F2F4F3]">
+                {item.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-[#4D5651] dark:text-[#9CA8A2]">
+                {item.body}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Verified Model Coverage */}
+      <section className="mx-auto max-w-6xl px-5 py-12 md:px-8">
+        <div className="rounded-3xl border border-[#141816]/10 bg-[#141816] p-6 text-white dark:border-[#262E2B] dark:bg-[#161B19] md:p-10">
+          <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#B6E776]">
+            Verified Model Coverage · class_names.json
           </p>
-          <div className="mt-8 grid md:grid-cols-2">
-            {AUDIENCES.map((a) => (
+          <h2 className="font-display mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
+            Real numbers from the trained model.
+          </h2>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {MODEL_STATS.map((stat) => (
               <div
-                key={a.who}
-                className="border-t border-[#0F1F14]/10 py-8 md:pr-12"
+                key={stat.label}
+                className="rounded-2xl border border-white/10 bg-white/5 p-5 dark:border-[#262E2B] dark:bg-[#0E1110]"
               >
-                <h3 className="font-display text-3xl leading-tight text-[#0F1F14]">
-                  {a.who}
-                </h3>
-                <p className="mt-3 max-w-sm leading-relaxed text-[#4A5A4F]">
-                  {a.what}
+                <p className="font-display text-4xl font-semibold text-[#8FD43D]">
+                  {stat.value}
+                </p>
+                <p className="mt-2 text-sm text-white/80 dark:text-[#9CA8A2]">
+                  {stat.label}
                 </p>
               </div>
             ))}
@@ -110,159 +213,103 @@ export default function ImpactPage() {
         </div>
       </section>
 
-      {/* What changes */}
-      <section className="bg-white py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-5 md:px-8">
-          <p className="font-data text-[11px] uppercase tracking-[0.18em] text-[#08671E]">
-            What changes
-          </p>
-          <h2 className="font-display mt-4 max-w-2xl text-4xl leading-[1.08] tracking-tight text-[#0F1F14] sm:text-5xl">
-            From guesswork to{" "}
-            <span className="italic text-[#08671E]">a clear next step.</span>
-          </h2>
-          <div className="mt-12 overflow-x-auto rounded-2xl border border-[#0F1F14]/10">
-            <table className="w-full min-w-[40rem] border-collapse text-left">
-              <thead>
-                <tr className="font-data text-[11px] uppercase tracking-[0.18em]">
-                  <th
-                    scope="col"
-                    className="bg-white px-6 py-4 font-medium text-[#4A5A4F]"
+      {/* Who it helps + Before/After */}
+      <section className="mx-auto max-w-6xl px-5 py-12 md:px-8">
+        <div className="grid gap-6 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <SectionHeader
+              eyebrow="Who it serves"
+              title="Built for the people closest to the crop."
+            />
+            <div className="mt-6 grid gap-3">
+              {AUDIENCES.map((a) => {
+                const Icon = a.icon;
+                return (
+                  <div
+                    key={a.title}
+                    className="flex items-start gap-3.5 rounded-2xl border border-[#E5E2DA] bg-white p-4 dark:border-[#262E2B] dark:bg-[#161B19]"
                   >
-                    Task
-                  </th>
-                  <th
-                    scope="col"
-                    className="bg-[#FAF8ED] px-6 py-4 font-medium text-[#4A5A4F]"
-                  >
-                    Today
-                  </th>
-                  <th
-                    scope="col"
-                    className="bg-[#08671E] px-6 py-4 font-medium text-[#AEF058]"
-                  >
-                    With KhetiLens
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {SHIFTS.map((s) => (
-                  <tr key={s.task} className="border-t border-[#0F1F14]/10">
-                    <th
-                      scope="row"
-                      className="font-display px-6 py-5 text-lg font-normal text-[#0F1F14]"
-                    >
-                      {s.task}
-                    </th>
-                    <td className="bg-[#FAF8ED] px-6 py-5 text-[#4A5A4F]">
-                      {s.before}
-                    </td>
-                    <td className="bg-[#08671E] px-6 py-5 text-white">
-                      {s.after}
-                    </td>
-                  </tr>
+                    <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-[#0F6B56]/10 text-[#0F6B56] dark:bg-[#8FD43D]/15 dark:text-[#8FD43D]">
+                      <Icon className="size-4" />
+                    </span>
+                    <div>
+                      <h3 className="font-display text-base font-semibold text-[#141816] dark:text-[#F2F4F3]">
+                        {a.title}
+                      </h3>
+                      <p className="mt-1 text-xs leading-relaxed text-[#4D5651] dark:text-[#9CA8A2]">
+                        {a.body}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="lg:col-span-7">
+            <div className="h-full rounded-3xl border border-[#E5E2DA] bg-white p-6 dark:border-[#262E2B] dark:bg-[#161B19] md:p-8">
+              <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#0F6B56] dark:text-[#8FD43D]">
+                Before & After
+              </p>
+              <h3 className="font-display mt-2 text-2xl font-semibold text-[#141816] dark:text-[#F2F4F3]">
+                From guesswork to structured care.
+              </h3>
+              <div className="mt-6 divide-y divide-[#E5E2DA] dark:divide-[#262E2B]">
+                {SHIFTS.map((shift) => (
+                  <div key={shift.task} className="py-4">
+                    <p className="text-sm font-semibold text-[#141816] dark:text-[#F2F4F3]">
+                      {shift.task}
+                    </p>
+                    <div className="mt-2 grid gap-2 sm:grid-cols-2">
+                      <p className="flex items-start gap-2 rounded-xl bg-[#F8F7F4] px-3 py-2 text-xs text-[#555F59] dark:bg-[#0E1110] dark:text-[#8E9B95]">
+                        <AlertCircle className="mt-0.5 size-3.5 shrink-0 text-[#C86D3B] dark:text-[#E59560]" />
+                        <span>{shift.before}</span>
+                      </p>
+                      <p className="flex items-start gap-2 rounded-xl bg-[#0F6B56]/8 px-3 py-2 text-xs font-medium text-[#0B5343] dark:bg-[#8FD43D]/12 dark:text-[#BCEB82]">
+                        <CheckCircle2 className="mt-0.5 size-3.5 shrink-0" />
+                        <span>{shift.after}</span>
+                      </p>
+                    </div>
+                  </div>
                 ))}
-              </tbody>
-            </table>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* Global context */}
-      <section className="bg-[#08671E] py-20 text-white md:py-28">
-        <div className="mx-auto max-w-6xl px-5 md:px-8">
-          <p className="font-data text-[11px] uppercase tracking-[0.18em] text-[#AEF058]">
-            The bigger picture
+      {/* Roadmap */}
+      <section className="mx-auto max-w-6xl px-5 pb-16 pt-8 md:px-8">
+        <div className="rounded-3xl border border-[#E5E2DA] bg-white p-6 dark:border-[#262E2B] dark:bg-[#161B19] md:p-8">
+          <p className="font-data text-[11px] uppercase tracking-[0.16em] text-[#C86D3B] dark:text-[#E59560]">
+            Roadmap
           </p>
-          <div className="mt-8 grid gap-10 md:grid-cols-[1fr_1fr_1.2fr] md:items-end">
-            <div>
-              <p className="font-display text-6xl italic leading-none text-[#AEF058]">
-                $220B+
-              </p>
-              <p className="mt-3 max-w-[16rem] text-sm leading-relaxed text-white/85">
-                is the yearly cost of plant diseases to the global economy.
-              </p>
-            </div>
-            <div>
-              <p className="font-display text-6xl italic leading-none text-[#AEF058]">
-                Up to 40%
-              </p>
-              <p className="mt-3 max-w-[16rem] text-sm leading-relaxed text-white/85">
-                of global crop production is lost to pests and diseases.
-              </p>
-            </div>
-            <p className="font-display text-2xl leading-snug md:text-3xl">
-              Even small gains in early detection add up across millions of
-              farms.
-            </p>
-          </div>
-          <p className="font-data mt-10 text-[10px] uppercase tracking-[0.18em] text-white/60">
-            Source: FAO
-          </p>
-        </div>
-      </section>
-
-      {/* Measuring success */}
-      <section className="bg-[#FAF8ED] py-20 md:py-28">
-        <div className="mx-auto max-w-6xl px-5 md:px-8">
-          <p className="font-data text-[11px] uppercase tracking-[0.18em] text-[#08671E]">
-            Measuring success
-          </p>
-          <h2 className="font-display mt-4 max-w-2xl text-4xl leading-[1.08] tracking-tight text-[#0F1F14] sm:text-5xl">
-            What we’ll{" "}
-            <span className="italic text-[#08671E]">hold ourselves to.</span>
-          </h2>
-          <div className="mt-12 grid gap-px overflow-hidden rounded-2xl bg-[#0F1F14]/10 sm:grid-cols-2 lg:grid-cols-4">
-            {METRICS.map((m) => (
-              <div key={m.label} className="bg-[#FAF8ED] p-7">
-                <p className="font-display text-5xl text-[#08671E]">
-                  {m.value}
-                </p>
-                <p className="mt-3 text-sm leading-relaxed text-[#4A5A4F]">
-                  {m.label}
-                </p>
+          <h3 className="font-display mt-2 text-2xl font-semibold text-[#141816] dark:text-[#F2F4F3]">
+            Where AgroDoc goes next.
+          </h3>
+          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {ROADMAP.map((item) => (
+              <div
+                key={item}
+                className="flex items-start justify-between gap-3 rounded-2xl border border-[#E5E2DA] bg-[#F8F7F4] p-4 dark:border-[#262E2B] dark:bg-[#0E1110]"
+              >
+                <span className="text-sm text-[#2B332F] dark:text-[#D5DDD9]">
+                  {item}
+                </span>
+                <span className="font-data shrink-0 rounded-full border border-[#C86D3B]/35 px-2 py-0.5 text-[10px] uppercase tracking-wider text-[#C86D3B] dark:border-[#E59560]/35 dark:text-[#E59560]">
+                  Planned
+                </span>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Limitations + roadmap */}
-      <section className="bg-white py-20 md:py-28">
-        <div className="mx-auto grid max-w-6xl gap-14 px-5 md:grid-cols-2 md:px-8">
-          <div>
-            <p className="font-data text-[11px] uppercase tracking-[0.18em] text-[#08671E]">
-              Honest limitations
-            </p>
-            <ul className="mt-6 divide-y divide-[#0F1F14]/10 border-y border-[#0F1F14]/10">
-              {LIMITS.map((l) => (
-                <li key={l} className="py-5 leading-relaxed text-[#0F1F14]">
-                  {l}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <p className="font-data text-[11px] uppercase tracking-[0.18em] text-[#08671E]">
-              What’s next
-            </p>
-            <ul className="mt-6 divide-y divide-[#0F1F14]/10 border-y border-[#0F1F14]/10">
-              {ROADMAP.map((r) => (
-                <li
-                  key={r}
-                  className="flex items-center justify-between gap-4 py-5 text-[#0F1F14]"
-                >
-                  <span>{r}</span>
-                  <span className="font-data rounded-full border border-[#08671E]/30 px-2.5 py-0.5 text-[10px] uppercase tracking-wider text-[#08671E]">
-                    Planned
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <CtaBand next={{ href: "/team", label: "Next: the team" }} />
+      <PublicCta
+        title="Meet the team behind AgroDoc."
+        description="Four builders combining computer vision, backend engineering, data workflows, and product design."
+        secondary={{ href: "/team", label: "Meet the Team" }}
+      />
     </main>
   );
 }

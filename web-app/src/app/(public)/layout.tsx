@@ -1,22 +1,28 @@
+import type { Metadata } from "next";
 import Topbar from "@/components/Topbar";
 import Footer from "@/components/Footer";
-import type { Metadata } from "next";
+import { fontVars } from "@/lib/fonts";
+
 export const metadata: Metadata = {
-  title: "Kheti Lens",
+  title: {
+    default: "AgroDoc — Prevent, Diagnose & Consult",
+    template: "%s | AgroDoc",
+  },
+  description:
+    "One unified platform for field-level disease prevention, AI leaf diagnosis, and direct consultation with plant pathologists.",
 };
 
-export default function Layout({
+export default function PublicLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
-    <div className="flex flex-col  min-h-screen w-full ">
+    <div
+      className={`${fontVars} font-ui flex min-h-screen w-full flex-col bg-[#F8F7F4] text-[#141816] selection:bg-[#0F6B56]/20 selection:text-[#0F6B56] dark:bg-[#0E1110] dark:text-[#F2F4F3] dark:selection:bg-[#8FD43D]/25 dark:selection:text-[#F2F4F3]`}
+    >
       <Topbar />
-
-      <div className="flex flex-col justify-center items-center h-full w-full">
-        {children}
-      </div>
+      <div className="flex-1 w-full">{children}</div>
       <Footer />
     </div>
   );
