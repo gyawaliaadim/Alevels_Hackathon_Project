@@ -1,5 +1,8 @@
 # AgroDoc
 
+![App Screenshot](./web-app/public/ss1.png)
+
+
 > **Prevent. Diagnose. Consult.**  
 > One crop-health workspace, from field risk to expert review.
 
@@ -241,6 +244,10 @@ Run from `web-app/`:
 | Persistence | SQLite stores images and messages; production needs deliberate privacy, backup, and scaling choices |
 | Public pages | Some copy and mockups still describe older static prevention and implementation details; this README follows the current dashboard/API code |
 
-## Team
+## 📸 Screenshots 
 
-The public team page credits four contributors across **backend/API**, **machine learning**, **frontend/product design**, and **data/research**. AgroDoc is a hackathon prototype exploring how connected AI support and human expertise can help growers act earlier.
+![App Screenshot](./web-app/public/ss2.png)
+![App Screenshot](./web-app/public/ss3.png)
+![App Screenshot](./web-app/public/ss4.png)
+![App Screenshot](./web-app/public/ss5.png)
+
